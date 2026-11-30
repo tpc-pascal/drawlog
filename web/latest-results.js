@@ -2,7 +2,7 @@
   "use strict";
   root.DrawlogResults = {
   "source_url": "https://vietlott.vn/",
-  "updated_at": "2026-11-10T21:43:07+00:00",
+  "updated_at": "2026-12-01T17:11:55+00:00",
   "products": [
     {
       "label": "Lotto 5/35",
@@ -22,265 +22,146 @@
     },
     {
       "label": "Max 3D Pro",
-      "draw_id": "00803",
-      "draw_date": "2026-11-10",
-      "source_url": "https://vietlott.vn/vi/trung-thuong/ket-qua-trung-thuong/max-3Dpro.html",
+      "draw_id": "811",
+      "draw_date": "2026-11-28",
+      "source_url": "https://xoso.net.vn/xs-vietlott.html",
       "prize_groups": [
         {
-          "mode": "Max 3D Pro",
+          "mode": "Max3DPro",
           "prizes": [
             {
               "prize": "Special",
               "numbers": [
-                "900",
-                "390"
+                "649",
+                "414"
               ]
             },
             {
-              "prize": "Giải phụ Đặc biệt",
+              "prize": "First",
               "numbers": [
-                "390",
+                "160",
+                "460",
+                "803",
                 "900"
               ]
             },
             {
-              "prize": "First",
-              "numbers": [
-                "132",
-                "654",
-                "802",
-                "358"
-              ]
-            },
-            {
               "prize": "Second",
               "numbers": [
-                "358",
-                "417",
-                "105",
-                "458",
-                "486",
-                "559"
+                "983",
+                "924",
+                "526",
+                "972",
+                "506",
+                "430"
               ]
             },
             {
               "prize": "Third",
               "numbers": [
-                "058",
-                "933",
-                "545",
-                "801",
-                "741",
-                "603",
-                "454",
-                "161"
-              ]
-            },
-            {
-              "prize": "Fourth",
-              "numbers": [
-                "900",
-                "390",
-                "132",
-                "654",
-                "802",
-                "358",
-                "358",
-                "417",
-                "105",
-                "458",
-                "486",
-                "559",
-                "058",
-                "933",
-                "545",
-                "801",
-                "741",
-                "603",
-                "454",
-                "161"
-              ]
-            },
-            {
-              "prize": "Fifth",
-              "numbers": [
-                "900",
-                "390"
-              ]
-            },
-            {
-              "prize": "Sixth",
-              "numbers": [
-                "132",
-                "654",
-                "802",
-                "358",
-                "358",
-                "417",
-                "105",
-                "458",
-                "486",
-                "559",
-                "058",
-                "933",
-                "545",
-                "801",
-                "741",
-                "603",
-                "454",
-                "161"
+                "053",
+                "828",
+                "131",
+                "237",
+                "579",
+                "878",
+                "621",
+                "236"
               ]
             }
           ]
         }
       ],
-      "stale": true,
-      "source_label": "Vietlott"
+      "source_label": "xoso.net.vn",
+      "stale": true
     },
     {
       "label": "Max 3D",
-      "draw_id": "01156",
-      "draw_date": "2026-11-09",
-      "source_url": "https://vietlott.vn/vi/trung-thuong/ket-qua-trung-thuong/max-3D.html",
+      "draw_id": "1164",
+      "draw_date": "2026-11-25",
+      "source_url": "https://xoso.net.vn/xs-vietlott.html",
       "prize_groups": [
         {
-          "mode": "Max 3D",
+          "mode": "Max3D",
           "prizes": [
-            {
-              "prize": "Special",
-              "numbers": [
-                "131",
-                "822",
-                "822",
-                "131"
-              ]
-            },
             {
               "prize": "First",
               "numbers": [
-                "251",
-                "636",
-                "626",
-                "985"
+                "886",
+                "402"
               ]
             },
             {
               "prize": "Second",
               "numbers": [
-                "687",
-                "454",
-                "353",
-                "550",
-                "096",
-                "427"
+                "872",
+                "966",
+                "021",
+                "135"
               ]
             },
             {
               "prize": "Third",
               "numbers": [
-                "854",
-                "831",
-                "941",
-                "083",
-                "053",
-                "785",
-                "542",
-                "308"
+                "176",
+                "816",
+                "536",
+                "437",
+                "048",
+                "079"
               ]
             },
             {
-              "prize": "Fourth",
+              "prize": "Consolation",
               "numbers": [
-                "131",
-                "822",
-                "251",
-                "636",
-                "626",
-                "985",
-                "687",
-                "454",
-                "353",
-                "550",
-                "096",
-                "427",
-                "854",
-                "831",
-                "941",
-                "083",
-                "053",
-                "785",
-                "542",
-                "308"
-              ]
-            },
-            {
-              "prize": "Fifth",
-              "numbers": [
-                "131",
-                "822"
-              ]
-            },
-            {
-              "prize": "Sixth",
-              "numbers": [
-                "251",
-                "636",
-                "626",
-                "985",
-                "687",
-                "454",
-                "353",
-                "550",
-                "096",
-                "427",
-                "854",
-                "831",
-                "941",
-                "083",
-                "053",
-                "785",
-                "542",
-                "308"
+                "112",
+                "624",
+                "602",
+                "417",
+                "632",
+                "180",
+                "431",
+                "457"
               ]
             }
           ]
         }
       ],
-      "stale": true,
-      "source_label": "Vietlott"
+      "source_label": "xoso.net.vn",
+      "stale": true
     },
     {
       "label": "Power 6/55",
-      "draw_id": "1422",
-      "draw_date": "2026-11-10",
+      "draw_id": "1430",
+      "draw_date": "2026-11-28",
       "source_url": "https://xoso.net.vn/xs-vietlott.html",
       "numbers": [
-        "01",
-        "02",
-        "21",
-        "38",
+        "04",
+        "27",
+        "37",
         "39",
-        "51"
+        "42",
+        "49"
       ],
-      "special": "12",
+      "special": "23",
       "source_label": "xoso.net.vn",
-      "stale": false
+      "stale": true
     },
     {
       "label": "Mega 6/45",
-      "draw_id": "1586",
-      "draw_date": "2026-11-08",
+      "draw_id": "1594",
+      "draw_date": "2026-11-27",
       "source_url": "https://xoso.net.vn/xs-vietlott.html",
       "numbers": [
-        "01",
-        "02",
-        "14",
-        "20",
+        "05",
         "23",
-        "36"
+        "27",
+        "35",
+        "38",
+        "45"
       ],
       "source_label": "xoso.net.vn",
-      "stale": false
+      "stale": true
     },
     {
       "label": "Bingo18",
@@ -299,35 +180,33 @@
     },
     {
       "label": "Keno",
-      "draw_id": "0302519",
-      "draw_date": "2026-11-10",
-      "source_url": "https://vietlott.vn/vi/trung-thuong/ket-qua-trung-thuong/winning-number-keno",
+      "draw_id": "304706",
+      "draw_date": "2026-11-29",
+      "source_url": "https://xoso.net.vn/xs-vietlott.html",
+      "source_label": "xoso.net.vn",
       "numbers": [
-        "06",
-        "10",
-        "15",
+        "12",
+        "16",
+        "18",
         "19",
-        "36",
-        "43",
-        "46",
-        "49",
+        "21",
+        "23",
+        "25",
+        "26",
+        "31",
+        "32",
+        "40",
+        "41",
+        "44",
+        "47",
         "50",
-        "52",
-        "53",
-        "55",
+        "58",
+        "64",
         "65",
-        "68",
         "70",
-        "71",
-        "72",
-        "74",
-        "75",
-        "76"
+        "71"
       ],
-      "parity": "Even (11)",
-      "size": "Big (15)",
-      "stale": true,
-      "source_label": "Vietlott"
+      "stale": true
     }
   ]
 };
