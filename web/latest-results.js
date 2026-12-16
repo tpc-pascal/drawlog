@@ -2,7 +2,7 @@
   "use strict";
   root.DrawlogResults = {
   "source_url": "https://vietlott.vn/",
-  "updated_at": "2026-12-15T12:33:05+00:00",
+  "updated_at": "2026-12-16T06:25:14+00:00",
   "products": [
     {
       "label": "Lotto 5/35",
@@ -22,8 +22,8 @@
     },
     {
       "label": "Max 3D Pro",
-      "draw_id": "817",
-      "draw_date": "2026-12-12",
+      "draw_id": "818",
+      "draw_date": "2026-12-15",
       "source_url": "https://xoso.net.vn/xs-vietlott.html",
       "prize_groups": [
         {
@@ -32,48 +32,48 @@
             {
               "prize": "Special",
               "numbers": [
-                "599",
-                "397"
+                "410",
+                "004"
               ]
             },
             {
               "prize": "First",
               "numbers": [
-                "025",
-                "130",
-                "085",
-                "224"
+                "280",
+                "249",
+                "500",
+                "036"
               ]
             },
             {
               "prize": "Second",
               "numbers": [
-                "891",
-                "327",
-                "351",
-                "032",
-                "106",
-                "658"
+                "592",
+                "084",
+                "398",
+                "331",
+                "358",
+                "420"
               ]
             },
             {
               "prize": "Third",
               "numbers": [
-                "285",
-                "821",
-                "311",
-                "136",
-                "728",
-                "162",
-                "032",
-                "607"
+                "688",
+                "041",
+                "373",
+                "286",
+                "437",
+                "324",
+                "878",
+                "918"
               ]
             }
           ]
         }
       ],
       "source_label": "xoso.net.vn",
-      "stale": true
+      "stale": false
     },
     {
       "label": "Max 3D",
@@ -128,24 +128,24 @@
         }
       ],
       "source_label": "xoso.net.vn",
-      "stale": true
+      "stale": false
     },
     {
       "label": "Power 6/55",
-      "draw_id": "1436",
-      "draw_date": "2026-12-12",
+      "draw_id": "1437",
+      "draw_date": "2026-12-15",
       "source_url": "https://xoso.net.vn/xs-vietlott.html",
       "numbers": [
-        "03",
-        "17",
-        "39",
-        "41",
-        "42",
-        "43"
+        "04",
+        "07",
+        "12",
+        "20",
+        "34",
+        "40"
       ],
-      "special": "49",
+      "special": "39",
       "source_label": "xoso.net.vn",
-      "stale": true
+      "stale": false
     },
     {
       "label": "Mega 6/45",
@@ -161,7 +161,7 @@
         "43"
       ],
       "source_label": "xoso.net.vn",
-      "stale": true
+      "stale": false
     },
     {
       "label": "Bingo18",
@@ -180,33 +180,33 @@
     },
     {
       "label": "Keno",
-      "draw_id": "306565",
-      "draw_date": "2026-12-14",
+      "draw_id": "306739",
+      "draw_date": "2026-12-16",
       "source_url": "https://xoso.net.vn/xs-vietlott.html",
       "source_label": "xoso.net.vn",
       "numbers": [
+        "05",
         "06",
-        "10",
-        "17",
-        "21",
-        "24",
-        "26",
-        "31",
-        "32",
+        "07",
+        "08",
+        "12",
+        "14",
+        "18",
+        "23",
         "33",
-        "35",
-        "39",
+        "34",
+        "40",
         "41",
-        "43",
-        "51",
+        "48",
+        "49",
         "59",
-        "60",
-        "64",
-        "66",
         "67",
-        "68"
+        "68",
+        "70",
+        "78",
+        "79"
       ],
-      "stale": true
+      "stale": false
     }
   ]
 };
