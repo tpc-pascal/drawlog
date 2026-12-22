@@ -2,7 +2,7 @@
   "use strict";
   root.DrawlogResults = {
   "source_url": "https://vietlott.vn/",
-  "updated_at": "2026-12-22T16:35:05+00:00",
+  "updated_at": "2026-12-22T21:50:59+00:00",
   "products": [
     {
       "label": "Lotto 5/35",
@@ -206,7 +206,7 @@
         "78",
         "79"
       ],
-      "stale": false
+      "stale": true
     }
   ]
 };
