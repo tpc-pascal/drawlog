@@ -2,7 +2,7 @@
   "use strict";
   root.DrawlogResults = {
   "source_url": "https://vietlott.vn/",
-  "updated_at": "2026-12-24T03:05:03+00:00",
+  "updated_at": "2026-12-24T11:17:24+00:00",
   "products": [
     {
       "label": "Lotto 5/35",
@@ -180,31 +180,31 @@
     },
     {
       "label": "Keno",
-      "draw_id": "307665",
+      "draw_id": "307727",
       "draw_date": "2026-12-24",
       "source_url": "https://xoso.net.vn/xs-vietlott.html",
       "source_label": "xoso.net.vn",
       "numbers": [
+        "02",
         "03",
         "04",
-        "05",
+        "06",
         "11",
-        "13",
-        "22",
-        "26",
-        "28",
-        "29",
-        "33",
-        "34",
-        "38",
-        "39",
-        "40",
-        "44",
-        "58",
+        "15",
+        "16",
+        "19",
+        "36",
+        "43",
+        "46",
+        "59",
+        "61",
+        "64",
+        "66",
+        "70",
+        "71",
+        "72",
         "74",
-        "75",
-        "76",
-        "78"
+        "80"
       ],
       "stale": false
     }
