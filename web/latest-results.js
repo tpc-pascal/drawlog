@@ -2,7 +2,7 @@
   "use strict";
   root.DrawlogResults = {
   "source_url": "https://vietlott.vn/",
-  "updated_at": "2026-12-31T10:28:07+00:00",
+  "updated_at": "2026-12-31T18:32:55+00:00",
   "products": [
     {
       "label": "Lotto 5/35",
@@ -73,7 +73,7 @@
         }
       ],
       "source_label": "xoso.net.vn",
-      "stale": false
+      "stale": true
     },
     {
       "label": "Max 3D",
@@ -128,7 +128,7 @@
         }
       ],
       "source_label": "xoso.net.vn",
-      "stale": false
+      "stale": true
     },
     {
       "label": "Power 6/55",
@@ -145,7 +145,7 @@
       ],
       "special": "34",
       "source_label": "xoso.net.vn",
-      "stale": false
+      "stale": true
     },
     {
       "label": "Mega 6/45",
@@ -161,7 +161,7 @@
         "39"
       ],
       "source_label": "xoso.net.vn",
-      "stale": false
+      "stale": true
     },
     {
       "label": "Bingo18",
@@ -206,7 +206,7 @@
         "77",
         "78"
       ],
-      "stale": false
+      "stale": true
     }
   ]
 };
